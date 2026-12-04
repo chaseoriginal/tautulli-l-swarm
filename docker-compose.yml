@@ -1,6 +1,6 @@
 services:
   tautulli:
-    image: ghcr.io/linuxserver/tautulli:v2.19.1-ls252
+    image: ghcr.io/linuxserver/tautulli:v2.19.1-ls254
     container_name: tautulli-l-swarm
     environment:
     - PUID=1000
