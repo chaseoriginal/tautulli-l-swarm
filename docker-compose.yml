@@ -18,7 +18,7 @@ services:
         constraints:
         - node.role==manager
       restart_policy:
-        condition: on-failure
+        condition: any
 volumes:
   tautulli-l-swarm_config:
     name: tautulli-l-swarm_config
